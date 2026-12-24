@@ -7,9 +7,9 @@ A Chrome extension that summarizes the page you're on (articles, YouTube videos,
 - **Article summary.** Key points from any page, in seconds.
 - **YouTube summary.** The gist of a video without watching it.
 - **Recipe view.** Pulls the actual recipe out of the storytelling.
-- **News critique.** A short read on tone, framing, and what the article leaves out.
+- **News critique.** The key points, what the article leaves out, who benefits from how it's framed, and questions to ask.
 
-All of it runs on Chrome's built-in Gemini Nano. No API keys, no server round-trips, no account.
+Summaries and critiques come from Chrome's built-in Gemini Nano. No API keys and no account.
 
 ## Who it's for
 
@@ -38,7 +38,7 @@ Then load the extension:
 
 ## Privacy
 
-Your data stays with you. Page content is processed by the AI model built into Chrome. Nothing is sent to a server, nothing is logged. See [PRIVACY.md](PRIVACY.md) for the full posture.
+Your data stays with you. Page content is processed inside your browser and is never sent to us. For a YouTube summary, the extension asks YouTube for the video's captions. See [PRIVACY.md](PRIVACY.md) for the rest.
 
 ## License
 
